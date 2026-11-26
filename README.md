@@ -5,6 +5,10 @@ for agricultural robotics. It runs both in Gazebo simulation and on the real
 robot (Roboteq motor controller, Ouster lidar, RealSense camera, Trimble RTK
 GPS), and includes a YOLO-based person-following demo.
 
+> Based on the original work of [Tamir Levin](https://github.com/LevinTamir)
+> ([LevinTamir/volcanibot_ws](https://github.com/LevinTamir/volcanibot_ws)),
+> developed as part of his MSc thesis. This repository continues that work.
+
 <p align="center">
   <img src="docs/images/volcanibot_rviz.jpeg" alt="Volcanibot in RViz with GPS antennas and odometry path" width="500">
 </p>
